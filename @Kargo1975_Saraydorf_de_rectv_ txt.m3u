@@ -316,6 +316,8 @@ http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:5E:89:74&stream=19715
 
 #EXTINF:-1 tvg-id="1df464fb2ed7" tvg-name="Adanalı" tvg-logo="https://webtv.muntvpremium.workers.dev/api.php?a=l&c=1df464fb2ed7" group-title="SİNEMA",Adanalı
 https://webtv.muntvpremium.workers.dev/#1df464fb2ed7
+#EXTINF:-1 tvg-id="11a369ed7cbd" tvg-name="Yedi Numara" tvg-logo="https://webtv.muntvpremium.workers.dev/api.php?a=l&c=11a369ed7cbd" group-title="SİNEMA",Yedi Numara
+https://webtv.muntvpremium.workers.dev/#11a369ed7cbd
 
 #EXTINF:-1 tvg-id="Tivi6" tvg-name="Tivi6" group-title="SİNEMA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tivi6-tr.png",Tivi 6
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/chunks.m3u8
