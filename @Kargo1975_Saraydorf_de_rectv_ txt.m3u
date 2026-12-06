@@ -204,7 +204,7 @@ https://www.htspor.com/canli-yayin
 #EXTINF:-1 tvg-id="Beinsports Haber" tvg-name="Beinsports Haber" group-title="SPOR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/bein-sports-haber-tr.png",Beinsports Haber
 https://www.youtube.com/watch?v=i7UpPgxfZZ8
 #EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" group-title="SPOR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/s-sport-tr.png",S Sport 1
-https://webtv.muntvpremium.workers.dev/#0512574803ae
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:5E:89:74&stream=712&extension=ts
 #EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" group-title="SPOR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/s-sport-2-tr.png",S Sport 2
 https://webtv.muntvpremium.workers.dev/#07005d82a1fb
 #EXTINF:-1 tvg-id="S Sport +" tvg-name="S Sport +" group-title="SPOR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/s-sport-plus-tr.png",S Sport +
