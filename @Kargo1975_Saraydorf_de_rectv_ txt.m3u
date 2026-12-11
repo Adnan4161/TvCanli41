@@ -363,8 +363,8 @@ https://saran-live.ercdn.net/disneyjunior/index.m3u8
 https://saran-live.ercdn.net/babytv/index.m3u8
 #EXTINF:-1 tvg-id="Şirinler" tvg-name="Şirinler" group-title="ÇOCUK" tvg-logo="https://i.imgur.com/0PnsVsi.png",Şirinler
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:5E:89:74&stream=197394&extension=ts
-#EXTINF:-1 tvg-id="Test Tv" tvg-name="Test Tv" group-title="ÇOCUK" tvg-logo="https://www.clipmax.com/png/middle/118-1188859_https-www-babytv-com-baby-tv-logo-png.png",TestTv
-http://ha.vixolity.com/vs/tt38515310/
+#EXTINF:-1 tvg-id="Test Tv" tvg-name="Test Tv" group-title="ÇOCUK" tvg-logo="https://www.clipmax.com/png/middle/118-1188859_https-www-babytv-com-baby-tv-logo-png.png",Test Tv
+http://ha.vixolity.com/vs/tt36842987/
 #EXTINF:-1 tvg-id="Test Tv" tvg-name="Test Tv" group-title="ÇOCUK" tvg-logo="https://www.clipmax.com/png/middle/118-1188859_https-www-babytv-com-baby-tv-logo-png.png",TestTv2
 hhttp://fetbol.ath.cx:8080/free.free@@./free.sport.@@/1333.ts
 
