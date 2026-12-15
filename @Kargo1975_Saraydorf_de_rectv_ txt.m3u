@@ -123,15 +123,15 @@ https://yayin30.haber100.com/live/finansturk/playlist.m3u8
 #EXTINF:-1 tvg-id="Sinemaaile" tvg-name="Sinemaaile" group-title="SİNEMA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/sinema-aile-hz-tr.png",Sinema Aile
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:5E:89:74&stream=197131&extension=ts
 #EXTINF:-1 tvg-id="Sinemaaksiyon" tvg-name="Sinemaaksiyon" group-title="SİNEMA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/sinema-aksiyon-tr.png",Sinema Aksiyon
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:A8:B7:16&stream=197134&extension=ts
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:5E:89:74&stream=1471692&extension=ts
 #EXTINF:-1 tvg-id="Sinemaaksiyon2" tvg-name="Sinemaaksiyon2" group-title="SİNEMA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/sinema-aksiyon2-tr.png",Sinema Aksiyon 2
-http://line.cdnteam-tv1.online:80/play/live.php?mac=00:1B:79:33:12:16&stream=1471693&extension=ts
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:5E:89:74&stream=1471693&extension=ts
 #EXTINF:-1 tvg-id="Sinema Yerli" tvg-name="Sinema Yerli" group-title="SİNEMA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/sinema-yerli-tr.png",Sinema Yerli
 http://line.cdnteam-tv1.online:80/play/live.php?mac=00:1B:79:33:12:16&stream=1471695&extension=ts&play_token=hTmHCV9VH9
 #EXTINF:-1 tvg-id="Sinema Yerli2" tvg-name="Sinema Yerli2" group-title="SİNEMA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/sinema-yerli-tr.png",Sinema Yerli 2
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:2E&stream=1471696&extension=ts
 #EXTINF:-1 tvg-id="Sinemakomedi" tvg-name="Sinemakomedi" group-title="SİNEMA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/sinema-komedi-tr.png",Sinema Komedi
-http://line.cdnteam-tv1.online:80/play/live.php?mac=00:1B:79:33:12:16&stream=1471694&extension=ts
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:5E:89:74&stream=1471694&extension=ts
 #EXTINF:-1 tvg-id="Sinemakomedi2" tvg-name="Sinemakomedi2" group-title="SİNEMA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/sinema-komedi2-tr.png",Sinema Komedi 2
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:5E:89:74&stream=197125&extension=ts
 #EXTINF:-1 tvg-id="Sinematv" tvg-name="Sinematv" group-title="SİNEMA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/sinema-tv-tr.png",Sinema Tv
@@ -314,13 +314,6 @@ http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:5E:89:74&stream=14716
 #EXTINF:-1 tvg-id="Bein Series4" tvg-name="Bein Series4" group-title="SİNEMA" tvg-logo="https://banner2.cleanpng.com/20181118/hlu/kisspng-bein-series-logo-bein-channels-network-bein-media-turkiye-tv-show-bing-images-5bf13a04b63317.5351684715425356847463.jpg",B Series 4
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:5E:89:74&stream=197150&extension=ts
 
-#EXTINF:-1 tvg-id="1df464fb2ed7" tvg-name="Adanalı" tvg-logo="https://webtv.muntvpremium.workers.dev/api.php?a=l&c=1df464fb2ed7" group-title="SİNEMA",Adanalı
-https://webtv.muntvpremium.workers.dev/#1df464fb2ed7
-#EXTINF:-1 tvg-id="11a369ed7cbd" tvg-name="Yedi Numara" tvg-logo="https://webtv.muntvpremium.workers.dev/api.php?a=l&c=11a369ed7cbd" group-title="SİNEMA",Yedi Numara
-https://webtv.muntvpremium.workers.dev/#11a369ed7cbd
-#EXTINF:-1 tvg-id="1f258510f596" tvg-name="FILMBOX AKSIYON" group-title="SİNEMA",FILMBOX AKSIYON
-https://webtv.muntvpremium.workers.dev/#1f258510f596
-
 #EXTINF:-1 tvg-id="Tivi6" tvg-name="Tivi6" group-title="SİNEMA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tivi6-tr.png",Tivi 6
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/chunks.m3u8
 #EXTINF:-1 tvg-id="Boncuk Tv" tvg-name="Boncuk Tv" group-title="SİNEMA" tvg-logo="https://i.ibb.co/LdkpP5GS/boncuktv.png",Boncuk Tv
@@ -350,7 +343,7 @@ http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:5E:89:74&stream=19714
 #EXTINF:-1 tvg-id="B Movies Türk" tvg-name="B Movies Türk" group-title="SİNEMA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/bein-movies-turk-hd-tr.png",B Movies Türk
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:5E:89:74&stream=197155&extension=ts
 #EXTINF:-1 tvg-id="Epic Drama" tvg-name="Epic Drama" group-title="SİNEMA" tvg-logo="https://image.pngaaa.com/398/2715398-middle.png",Epic Drama
-http://nxtbox.uk:80/play/live.php?mac=00:1A:79:A1:8A:84&stream=109552&extension=ts
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:5E:89:74&stream=197138&extension=ts
 #EXTINF:-1 group-title="SİNEMA" tvg-logo="http://zdi2vdd5r0wt.merlincdn.net/content/B/IQ/246150/logo.png",MovieSmart Classic
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:5E:89:74&stream=197139&extension=ts
 #EXTINF:-1 tvg-id="Rize Türk" tvg-name="Rize Türk" group-title="SİNEMA" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFqUAdF7Tg2HfBWFru-Yl2rVntju4lRUSxFIMR4gvaHV7Y1FyGZnFma2QbxHzL0yw-ofOqVt2oQk-BaoW_iYIbEri56Q0ZrW90tPnFNCLTZMd3sSy5JyEbb_p5zhNVyxJQa4U-dd3scI6Z8CBhrnDMF-TGkgZfCdoDqcP5SBWkM18IoCx_ObsNO1AUJw/s434/rizeturktv.png",Rize Türk
@@ -499,10 +492,6 @@ https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-id="Sdm Tv" tvg-name="Sdm Tv" group-title="SİNEMA" tvg-logo="https://www.sdmtv.com.tr/logo.png?t=1786078599",Sdm Tv
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://server-cover-prod.nimostatic.tv/202504061743967500394_2139512740036_cover.png?t=1785538200000" group-title="SİNEMA",Teleon
-https://cdn-teleonchannels.yayin.com.tr/teleonchannels/teleonchannels/chunklist_w2028408927.m3u8
-
-
 
 
 
