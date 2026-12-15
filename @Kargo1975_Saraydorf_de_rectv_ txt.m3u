@@ -517,6 +517,17 @@ https://canli.gopsentv.com:3604/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFvZLrvn47GvrMPoF4O53z59dJ49HGcYguw8KtaCpomQ&s=10" group-title="SİNEMA",AKKON TV
 https://ip.akkontv.com:3205/stream/play.m3u8
 
+#EXTINF:-1 tvg-logo="http://sltv-logo.cms-s.com/logo/turkeyT/cine_office1.png" group-title="SİNEMA",CINE OFFICE 1
+http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=646644&extension=ts
+#EXTINF:-1 tvg-logo="http://sltv-logo.cms-s.com/logo/turkeyT/cine_office2.png" group-title="SİNEMA",CINE OFFICE 2
+http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=646643&extension=ts
+#EXTINF:-1 tvg-logo="http://sltv-logo.cms-s.com/logo/turkeyT/cine_office3.png" group-title="SİNEMA",CINE OFFICE 3
+http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=646642&extension=ts
+#EXTINF:-1 tvg-logo="http://sltv-logo.cms-s.com/logo/turkeyT/cine_office4.png" group-title="SİNEMA",CINE OFFICE 4
+http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=646641&extension=ts
+#EXTINF:-1 tvg-logo="http://sltv-logo.cms-s.com/logo/turkeyT/cine_office5.png" group-title="SİNEMA",CINE OFFICE 5
+http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=646640&extension=ts
+
 
 
 
