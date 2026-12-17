@@ -527,6 +527,29 @@ http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=646642&extensio
 http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=646641&extension=ts
 #EXTINF:-1 tvg-logo="http://sltv-logo.cms-s.com/logo/turkeyT/cine_office5.png" group-title="SİNEMA",CINE OFFICE 5
 http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=646640&extension=ts
+#EXTINF:-1 tvg-logo="https://www.logolarimiz.com/logo/Ozel/7.24.png" group-title="SİNEMA",YERLİ KOMEDI SALON 1
+http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=1114978&extension=ts
+#EXTINF:-1 tvg-logo="https://www.logolarimiz.com/logo/Ozel/7.24.png" group-title="SİNEMA",YERLİ KOMEDI SALON 2
+http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=1114977&extension=ts
+#EXTINF:-1 tvg-logo="https://www.logolarimiz.com/logo/Ozel/7.24.png" group-title="SİNEMA",AKSIYON SALON 1
+http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=1114972&extension=ts
+#EXTINF:-1 tvg-logo="https://www.logolarimiz.com/logo/Ozel/7.24.png" group-title="SİNEMA",AKSIYON SALON 2
+http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=1114971&extension=ts
+#EXTINF:-1 tvg-logo="https://www.logolarimiz.com/logo/Ozel/7.24.png" group-title="SİNEMA",AKSIYON SALON 3
+http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=1114970&extension=ts
+#EXTINF:-1 tvg-logo="https://www.logolarimiz.com/logo/Ozel/7.24.png" group-title="SİNEMA",ATA DEMİRER
+http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=1114964&extension=ts
+#EXTINF:-1 tvg-logo="https://www.logolarimiz.com/logo/Ozel/7.24.png" group-title="SİNEMA",MASKELİ BEŞLER
+http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=1114963&extension=ts
+#EXTINF:-1 tvg-logo="https://www.logolarimiz.com/logo/Ozel/7.24.png" group-title="SİNEMA",RECEP IVEDIK
+http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=1114962&extension=ts
+#EXTINF:-1 tvg-logo="https://ihob.net/images/2021/08/29/P1.png" group-title="SİNEMA",PROTURK 4K ULTRA
+http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=145266&extension=ts
+#EXTINF:-1 tvg-logo="https://iptvmarketi.com/FiX.png" group-title="SİNEMA",Fix Cinema Bilimkurgu
+http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=210103&extension=ts
+
+
+
 
 
 
