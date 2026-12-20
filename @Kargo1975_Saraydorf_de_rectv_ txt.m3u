@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="Trt1" tvg-name="TRT 1" group-title="ULUSAL" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-1-hd-tr.png",TRT 1
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:5E:89:74&stream=196699&extension=ts
+https://xbyte.lxi.be/vavo.php?ID=194373112
 #EXTINF:-1 tvg-id="Atv" tvg-name="ATV" group-title="ULUSAL" tvg-logo="https://i.ibb.co/212pfbZ9/atv.jpg",ATV
 https://www.atv.com.tr/canli-yayin
 #EXTINF:-1 tvg-id="KanalD" tvg-name="Kanal D" group-title="ULUSAL" tvg-logo="https://i.imgur.com/9o1atM6.png",Kanal D
